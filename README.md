@@ -5,6 +5,7 @@
 >
 > - 原版版权归 *小唐的Token and Daozai contributors* 所有，遵循 MIT 许可；本修改版同样以 MIT 发布。
 > - 本版基于原版 **v0.6.72**，只做了一处功能性新增：顶栏齿轮右侧加了「系统功能」入口（20 个系统工具 + 电源二次确认）。
+> - **下载修改版**：[Releases · v0.6.72-mod.1](https://github.com/LangXu6/xiaotang-daozai-systools/releases/latest)（`daozai.exe`，28 MB，双击即用）
 > - 具体改动逐条列在 [MODIFICATIONS.md](MODIFICATIONS.md)，完整说明见下方原始 README。
 > - 遇到问题请先确认是不是这个改动导致的；原版的功能缺陷请反馈给原作者。
 > - 想用原版、看更新、提 issue：**https://github.com/Renly1994/xiaotang-daozai**
