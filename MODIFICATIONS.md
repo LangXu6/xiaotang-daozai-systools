@@ -33,6 +33,8 @@
 - 新按钮在 `414–442`，中心 428，图标是四宫格 `paint::apps`；
 - 玻璃模式下走 `glass_disc`，普通模式是悬停光圈，左右停靠时用 `edge_control` 淡出。
 
+<img src="docs/screenshots/01-entry.png" width="900" alt="顶栏齿轮右边的四宫格按钮" />
+
 ### 3. 面板加宽 34px
 
 `PW` 从 `419` 改成 `453`。
@@ -48,9 +50,13 @@
   下层页面的「暂无音乐」「上一首/播放/下一首」会透上来，叠几层都压不住，改成直接铺不透明色；
 - `sys_ink()` 按底色亮度自动切换文字色，浅色玻璃皮肤下白字不会糊掉。
 
+<img src="docs/screenshots/02-grid.png" width="900" alt="系统功能网格：四行五列" />
+
 ### 5. 电源二次确认（`draw_sys_confirm`）
 
 锁定 / 睡眠 / 重启 / 关机点了先停在确认页，取消回网格，确认才发命令。未确认前不会有任何动作。
+
+<img src="docs/screenshots/03-confirm.png" width="900" alt="关机二次确认页" />
 
 ### 6. 串联
 

@@ -10,6 +10,26 @@
 > - 遇到问题请先确认是不是这个改动导致的；原版的功能缺陷请反馈给原作者。
 > - 想用原版、看更新、提 issue：**https://github.com/Renly1994/xiaotang-daozai**
 
+## 修改版特色
+
+在顶栏齿轮右边新增了一个四宫格按钮，点开就是 20 个常用系统工具，电源类动作还要再确认一次。原版功能一个没删。
+
+<img src="docs/screenshots/01-entry.png" width="900" alt="顶栏新增的系统功能入口：齿轮右边的四宫格按钮" />
+
+**① 入口**　就在齿轮右边。鼠标悬停会提示「系统功能」，点一下展开。
+
+<img src="docs/screenshots/02-grid.png" width="900" alt="系统功能网格：四行五列共 20 项" />
+
+**② 网格**　4 行 5 列共 20 项。前三行是常用工具，最后一行是四个电源动作，用橙色单独区分。
+
+<img src="docs/screenshots/03-confirm.png" width="900" alt="关机二次确认页" />
+
+**③ 二次确认**　锁定 / 睡眠 / 重启 / 关机不会立即执行，先问一次；点「取消」退回网格，不会触发任何动作。
+
+为了放下这个按钮，面板宽度从 419 加宽到 453，其余布局未动。逐条改动见 [MODIFICATIONS.md](MODIFICATIONS.md)。
+
+---
+
 <div align="center">
 
 <img src="assets/daozai-logo.png" width="112" alt="岛仔" />
